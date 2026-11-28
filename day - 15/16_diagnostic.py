@@ -21,14 +21,17 @@ try:
     print(f"Сумма: {s}, максимум: {num_max}, среднее: {average}")
 except ValueError:
     print("Введите корректное число(а)!")
-
-text = "to, be, or, not, to, be."
-words = text.replace(" ,", " ")
+def get_count(pair):
+    return pair[1]
+text = "To be, or not to be, that is the question."
+text = text.lower()
+text = text.replace(",", "")
+text = text .replace(".", "")
 words = text.split()
-words = words.lower()
-counts = {}
-for word in counts:
-    counts[word] = counts.get(word, 0) + 1
-
-print(counts)
-
+words_dict = {}
+for word in words:
+    words_dict[word] = words_dict.get(word, 0) + 1
+sorted_words = sorted(words_dict.items(), key = get_count, reverse = True)
+top3 = sorted_words[:3]
+for word, count in top3:
+    print(f"{word}: {count}")
