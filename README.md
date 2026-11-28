@@ -19,3 +19,4 @@ My journey learning Python from scratch, day by day.
 - day-13 - list comprehensions
 - day-14 - pip and venv
 - day-15 - dict get/items/values, word count
+- day-17 - основы ООП (класс, объект, __init__, self, методы)
