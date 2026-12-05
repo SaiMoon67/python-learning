@@ -20,3 +20,5 @@ My journey learning Python from scratch, day by day.
 - day-14 - pip and venv
 - day-15 - dict get/items/values, word count
 - day-17 - основы ООП (класс, объект, __init__, self, методы)
+- day-18 - inheritance, super(), method overriding
+- day-19 - __str__ and __repr__, encapsulation, property
